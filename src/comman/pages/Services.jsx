@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { FaShoppingBag, FaHotel, FaCalendarAlt, FaCheckCircle, FaLeaf, FaUmbrellaBeach, FaGlassCheers, FaShieldAlt, FaUsers, FaChartLine, FaHandshake, FaCogs, FaSyncAlt, FaMobileAlt, FaHeadset, FaLock } from 'react-icons/fa';
 import { MdOutlineAgriculture, MdEventAvailable, MdLocalOffer, MdVerifiedUser, MdDashboard, MdIntegrationInstructions, MdSpeed, MdSecurity } from 'react-icons/md';
 
-const ServicesPage = () => {
+const Services = () => {
   const [activeTab, setActiveTab] = useState('all');
   const [stats, setStats] = useState({
     activeUsers: 0,
@@ -774,4 +774,4 @@ const ServicesPage = () => {
   );
 };
 
-export default ServicesPage;
+export default Services;
